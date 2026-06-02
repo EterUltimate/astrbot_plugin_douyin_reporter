@@ -1,0 +1,8 @@
+name: astrbot_plugin_douyin_reporter
+display_name: Douyin Evidence Reporter
+short_desc: 抖音视频搜索与人工举报材料整理插件。
+desc: 根据管理员提示词搜索抖音公开视频，生成候选证据和人工确认后的举报材料，不自动提交举报。
+version: v0.1.0
+author: EterUltimate
+repo: https://github.com/EterUltimate/astrbot_plugin_douyin_reporter
+astrbot_version: ">=4.16,<5"

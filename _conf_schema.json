@@ -1,0 +1,66 @@
+{
+  "client_key": {
+    "type": "string",
+    "description": "Douyin client_key",
+    "hint": "移动/网站应用的 client_key。"
+  },
+  "client_secret": {
+    "type": "string",
+    "description": "Douyin client_secret",
+    "hint": "仅用于获取 client_token，不会写入导出材料。"
+  },
+  "max_results": {
+    "type": "int",
+    "description": "最大候选数量",
+    "default": 20,
+    "hint": "每次 dy_scan 最多保存的候选视频数量。"
+  },
+  "score_threshold": {
+    "type": "float",
+    "description": "候选置信度阈值",
+    "default": 0.25,
+    "hint": "范围 0-1，越高越保守。"
+  },
+  "request_timeout": {
+    "type": "float",
+    "description": "请求超时秒数",
+    "default": 10.0
+  },
+  "rate_limit_seconds": {
+    "type": "float",
+    "description": "搜索请求间隔秒数",
+    "default": 1.0,
+    "hint": "用于降低触发平台频控的风险。"
+  },
+  "model_provider": {
+    "type": "string",
+    "description": "可选模型提供商",
+    "_special": "select_provider",
+    "default": "",
+    "hint": "v1 保留配置位，默认不调用模型。"
+  },
+  "reviewer_allowlist": {
+    "type": "list",
+    "description": "复核人员用户 ID 白名单",
+    "default": [],
+    "hint": "为空时允许所有 AstrBot 管理员使用。"
+  },
+  "sort_type": {
+    "type": "int",
+    "description": "排序方式",
+    "default": 0,
+    "hint": "0=综合排序，1=最多点赞，2=最新发布。"
+  },
+  "publish_time": {
+    "type": "int",
+    "description": "发布时间范围",
+    "default": 0,
+    "hint": "0=不限，1=一天内，7=七天内，180=半年内。"
+  },
+  "device_id": {
+    "type": "string",
+    "description": "设备 ID",
+    "default": "",
+    "hint": "非字节内部租户可留空，插件会为请求生成随机数。"
+  }
+}
